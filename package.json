@@ -1,0 +1,23 @@
+{
+  "name": "redis-proj",
+  "version": "1.0.0",
+  "description": "",
+  "main": "src/app.js",
+  "scripts": {
+    "start": "node --env-file=.env src/app.js",
+    "dev": "node --env-file=.env --watch src/app.js",
+    "notifications": "node --env-file=.env src/notification-service.js",
+    "stream": "node --env-file=.env src/stream-reader.js"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "module",
+  "devDependencies": {
+    "@types/node": "^25.6.0"
+  },
+  "dependencies": {
+    "express": "^5.2.1",
+    "redis": "^5.12.1"
+  }
+}
