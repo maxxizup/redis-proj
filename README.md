@@ -16,6 +16,7 @@
 - Node.js 24
 - Express
 - Redis 7
+- Docker Compose
 
 ## Быстрый старт
 
